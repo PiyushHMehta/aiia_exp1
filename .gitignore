@@ -1,0 +1,8 @@
+# Ignore model weights
+*.pt
+
+# Ignore results and cache
+runs/
+results/
+__pycache__/
+*.log
